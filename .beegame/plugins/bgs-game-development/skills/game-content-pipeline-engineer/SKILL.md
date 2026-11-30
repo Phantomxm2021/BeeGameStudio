@@ -22,7 +22,7 @@ During production, use the suitable set and fill its gameplay gaps. For missing 
 
 Use code-drawn core art only when the user chooses it. If a core role remains uncovered, identify that role and continue with the usable files. Engine layout, effects and animation of adopted artwork are ordinary implementation work.
 
-Hand off each chosen file’s actual returned project-relative path, gameplay role, source, license and required credits, including when Library use is optional. If a batch partly fails, retain every ready item and its path. Identify failed selections and any left unattempted separately. During implementation, bind the selected files to those roles and exercise them in play. Record the requirement, incompatibility or observed defect that justifies replacing a selection. For integrated public assets, follow the [source record format](../../references/resource-selection.md#adopted-public-sources).
+Hand off each chosen file’s actual returned project-relative path, gameplay role, source, license and required credits. If a batch partly fails, retain every ready item and its path. Identify failed selections and any left unattempted separately. During implementation, bind the selected files to those roles and exercise them in play. Record the requirement, incompatibility or observed defect that justifies replacing a selection. For integrated public assets, follow the [source record format](../../references/resource-selection.md#adopted-public-sources).
 
 ## Produce or adapt artwork when needed
 

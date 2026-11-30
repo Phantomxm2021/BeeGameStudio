@@ -29,15 +29,15 @@ Connect the required mechanics into a player flow from first contact through act
 
 Use [Art direction](../game-art-director-expert/SKILL.md) to sketch competing whole frames at play size where the look is open. Keep the player moment fixed; vary viewpoint, spatial arrangement and visual treatment. Could the same frame serve the discarded experience with only new labels or colors? If so, identify the shared constraint or try a composition that better expresses the chosen experience.
 
-Develop [scene](../game-scene-designer/SKILL.md) and [UI/UX](../game-ui-ux-designer/SKILL.md) on that frame. Resolve space, sightlines, controls and feedback together in a rough sketch. Inspect available [asset samples](../../references/resource-selection.md) when appearance or motion could change what works.
+Develop [scene](../game-scene-designer/SKILL.md) and [UI/UX](../game-ui-ux-designer/SKILL.md) on that frame. Resolve space, sightlines, controls and feedback together in a rough sketch. Before choosing how to produce core art, inspect suitable user or project files, then [Library samples](../../references/resource-selection.md) for missing roles. Use what works at play size; carry gaps into production.
 
 ## 5. Assemble and review the GDD
 
 Assemble the MVP design in `docs/GDD.md` under the user's title or a short project title. Distinguish user requirements from team choices about MVP scope. Describe player flow, rules, visual direction, scenes and interface at buildable detail. Identify user-confirmed appearance and required player cues. For major choices, record the evidence, alternative and reason. Keep unresolved design questions with the choices they affect. Leave test procedures and coverage to QA; retain any user-requested delivery checks in the brief.
 
-Give any delegated GDD author and the independent native [reviewer](../game-design-check/SKILL.md) the original brief, the user's actual interview answers and qualifications, fixed settings, chosen direction and its evidence. Ask the reviewer to check any decision that restricts first-build asset selection alongside the rules and player flow. The reviewer reads the saved GDD in a fresh context.
+Spawn a separate native sub-agent to [review the saved GDD](../game-design-check/SKILL.md) in a fresh context. Give the reviewer and any delegated author the original brief, interview answers, fixed settings, chosen direction and evidence. Have the reviewer check rules, player flow and any restriction on first-build assets.
 
-Wait for the reviewer's report before implementing the design. While the review is running, only prepare work that does not depend on the design, such as checking the toolchain. Resolve blocking findings in the GDD, ask the same reviewer to recheck the affected decisions, and wait for that report. Start implementing the reviewed design once the latest report clears the blockers.
+If the native tool is missing or rejects the request, report the missing tool or returned error and leave the design awaiting independent review. While waiting for the reviewer's report, only prepare work independent of the design. Resolve blocking findings in the GDD, ask the same reviewer to recheck the affected decisions, and wait for that report. Start implementing the reviewed design once the latest report clears the blockers.
 
 ## Build the first playable version
 
