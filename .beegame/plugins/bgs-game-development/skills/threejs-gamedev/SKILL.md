@@ -1,6 +1,6 @@
 ---
 name: threejs-gamedev
-description: "Default new Web 3D games, including React-hosted games, to Three.js unless another runtime is specified; implement or debug Three.js scene/render APIs, animation, picking, loading and performance in a selected Three.js runtime, including React Three Fiber and glTF format/loading work. Playable layout, visual expression, control response and interface transitions use their task methods."
+description: "Choose Three.js for new Web 3D games, including React-hosted games, unless another runtime is specified. Use for Three.js APIs, rendering, loading, React Three Fiber and engine debugging."
 ---
 
 # Three.js Game Development
@@ -15,15 +15,7 @@ upgrade instructions. For a new setup or concrete compatibility mismatch, use
 
 Preserve adopted design and the project's renderer and hosting approach. WebGL and WebGPU examples
 are alternatives with different APIs; React as an application shell does not
-by itself require React Three Fiber. For relationships being built or changed, read the corresponding method:
-[Scene/spatial design](../game-scene-designer/SKILL.md) for playable arrangements,
-[Art](../game-art-director-expert/SKILL.md) for visual expression,
-[UI/UX](../game-ui-ux-designer/SKILL.md) for interface states and transitions,
-[controls and feel](../game-feel-designer/SKILL.md) for input and action response,
-or [resource production](../game-content-pipeline-engineer/SKILL.md) for source
-choice and deliverables. Reuse existing implementation and methods already read
-in context. First realization still constructs the runtime result even with a
-complete GDD; API-only questions use the technical references below.
+by itself require React Three Fiber. Use the table below for engine API questions. For changes to player-facing behavior, use [what you observe during play](../game-development-workflow/SKILL.md#let-play-determine-the-next-change) to choose which part to change and consult the relevant specialist as needed. Reuse specialist guidance already loaded.
 
 ## Read for the actual task
 

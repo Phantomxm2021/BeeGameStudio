@@ -1,15 +1,16 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "bgs-game-development",
-  "version": "1.0.57",
-  "description": "Game development workflow with specialist methods for design, resource production, runtime implementation and playtesting.",
+  "version": "1.0.95",
+  "description": "Turn a game brief into a playable MVP with reference-backed design, coordinated scene and interface work, asset integration and playtesting.",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Bee Game Studio",
         "shortDescription": "Cross-engine game design, assets, implementation and testing",
         "defaultPrompt": [
-          "Use $bgs-game-development:game-development-workflow to advance game production from the current requirements and selected design."
+          "Use $bgs-game-development:game-development-workflow to build and verify a playable game from this brief.",
+          "Use $bgs-game-development:game-playtest-performance to playtest the browser game and report concrete issues."
         ]
       }
     }

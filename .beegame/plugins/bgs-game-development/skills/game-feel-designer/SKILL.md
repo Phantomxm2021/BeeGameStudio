@@ -1,6 +1,6 @@
 ---
 name: game-feel-designer
-description: "Design, implement or repair device-to-action mappings, control response and coordinated event feedback for the selected inputs and camera. Use for first controls, action feel or a diagnosed mapping/response problem; assets and effects use their production methods."
+description: "Tune how player actions feel on the intended controls. Use when input timing, buffering, movement, impact or recovery needs adjustment, or when camera, animation, sound and haptics give conflicting feedback."
 ---
 
 # Game Controls and Feel
@@ -11,7 +11,7 @@ Make the current action's response and consequence perceptible and consistent wi
 
 Resolve the available actions, devices, camera and movement basis from the agreed mechanics and control definitions. Keep view orientation, body orientation and requested movement distinct where the scheme needs them. Preserve the chosen basis after camera changes and analog strength before applying the actual runtime's collision and movement rules; horizontal ground movement excludes pitch/roll, while flight can require them.
 
-Use [screen controls](../../references/screen-controls.md) for keyboard, pointer, touch or gamepad mappings, or [XR locomotion](../../references/xr-locomotion.md) for tracked input and rig movement. Choose only the applicable mapping; a platform or profile label does not define the game's actions. A mapping defect uses [input diagnosis](../../references/interaction-acceptance.md), while response construction follows below.
+For held controls, the game's input owner clears held and queued actions when it loses input. Use [screen controls](../../references/screen-controls.md) for focus handling and keyboard, pointer, touch or gamepad mappings, or [XR locomotion](../../references/xr-locomotion.md) for tracked input and rig movement. Choose only the applicable mapping; a platform or profile label does not define the game's actions. A mapping defect uses [input diagnosis](../../references/interaction-acceptance.md), while response construction follows below.
 
 ## Shape the current action
 
@@ -23,7 +23,7 @@ Separate input acknowledgment, action execution, contact and consequence where m
 
 ## Compose feedback across channels
 
-Choose a primary cue and any reinforcement for their information and sensation, timing them against the same confirmed event and subject. Strong/weak events differ for a reason. Use the relevant construction method: [art realization](../game-art-director-expert/SKILL.md#realize-the-expression) for effects, [audio](../game-audio-designer/SKILL.md#choose-and-produce-the-audible-roles) for audible cues, or [UI](../game-ui-ux-designer/SKILL.md#make-actions-tangible-and-truthful) for interface feedback. Reuse settled choices and guidance already loaded; [sheet production](../../references/spritesheet-production.md) prepares sheet-based feedback. Preserve targets, aim and essential HUD information.
+Choose a primary cue and any reinforcement for their information and sensation, timing them against the same confirmed event and subject. Strong/weak events differ for a reason. Use the relevant construction method: [art realization](../game-art-director-expert/SKILL.md#realize-the-expression) for effects, [audio](../game-content-pipeline-engineer/references/game-audio.md#choose-and-produce-the-audible-roles) for audible cues, or [UI](../game-ui-ux-designer/SKILL.md#make-actions-tangible-and-truthful) for interface feedback. Reuse settled choices and guidance already loaded; [sheet production](../../references/spritesheet-production.md) prepares sheet-based feedback. Preserve targets, aim and essential HUD information.
 
 Where the event feedback is undecided, consider shake, hit stop, slow motion or haptics. Distinguish presentation pauses from changes to gameplay time, input or audio; do not assume device capabilities or change physics as cosmetic tuning. For overlapping or interrupted events, decide which information takes priority and use the existing channel lifecycle. Retain essential feedback when a channel is reduced/unavailable without adding a general effects scheduler.
 

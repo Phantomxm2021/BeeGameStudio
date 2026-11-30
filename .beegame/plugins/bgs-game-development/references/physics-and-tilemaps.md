@@ -1,6 +1,6 @@
 # Physics and tilemaps
 
-Use for contact outcomes, reusable bodies, coordinate mismatch or Tiled loading.
+Use for Phaser body configuration, contact resolution, reusable bodies or Tiled loading.
 
 ## Select a body model for the actual mechanic
 
@@ -21,9 +21,9 @@ explicitly when integrating pixels/second with millisecond frame times.
 
 ## Presentation versus collision geometry
 
-Transparent frame padding, origin, display scale and body offsets all affect
-where the player sees contact. Inspect the body in the same world/camera as the
-sprite before changing gameplay dimensions to compensate for artwork padding.
+When locating the Phaser body relative to the sprite,
+account for frame padding, origin, display scale and body offsets. Compare both
+in the same world and camera coordinates.
 A resized static object may need its static body refreshed; check the installed
 body API. Moving a dynamic sprite is not the same as moving a static body.
 

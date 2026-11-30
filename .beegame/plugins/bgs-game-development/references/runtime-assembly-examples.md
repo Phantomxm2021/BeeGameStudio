@@ -40,9 +40,26 @@ world point.
 
 ## Occlusion needs separable source parts
 
-Assume the supplied basket-back and basket-front textures share a full-canvas
-pivot at bottom center. The apple is a separate texture. This fragment changes
-only visual assembly; it creates no physics bodies or new gameplay rules.
+Suppose the brief shows a picker reaching into a basket as a crow steals an
+apple. Follow the apple through that moment. It starts partly hidden behind
+the rim, rises above it and leaves with the crow. The painted weave can stay
+with the basket. The inside must still look complete after the apple leaves.
+For a painted 2D view, splitting the near rim lets it cover both the apple and
+the reaching hand. If the basket changes place in a narrower layout, move its
+pieces together and keep the bench beneath it painted. In a 3D scene, a hollow
+basket mesh can supply the same occlusion as the camera moves.
+
+Follow the two subjects separately. The picker's planted feet and reaching hand
+show the attempt. The crow leans to grip the fruit, lifts it at the beak and
+beats its wings to leave. A sliding idle bird would leave the beak and wings in
+the same pose throughout. Choose drawings, articulated parts or a rig that
+show the contacts the selected reference calls for. Preview the reach and
+departure at play size and speed. If the apple pops through the rim or drifts
+off the beak, revise the source coverage, pose or attachment that causes it.
+Hand off the observed rim order, grip point and release timing with the assets.
+
+For the apple's starting position in this 2D example, the two basket textures
+share a full-canvas pivot at bottom center. The apple is a separate texture.
 
 ```ts
 import type Phaser from 'phaser';

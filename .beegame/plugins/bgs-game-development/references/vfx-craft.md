@@ -9,7 +9,7 @@ Describe the first readable shape, its size relative to the subject, the meaning
 | Visible need | Useful representation | Boundary |
 | --- | --- | --- |
 | Light falloff, noise, emission, trails, flowing or eroding masks | Existing engine particles, geometry and material/shader facilities | These mathematical and compositing operations are normal VFX methods, not a reason to redraw unrelated artwork. A ring or flash may legitimately use only transforms and opacity. |
-| Painted fire, smoke, slash strokes or detailed material shapes | Suitable supplied, library, Web or authorized AI-produced textures/sequences under the existing source policy | Runtime scaling and tint do not create missing painted detail or required silhouette changes. Use the system imagegen Skill if image generation is selected. |
+| Painted fire, smoke, slash strokes or detailed material shapes | Suitable supplied, library, Web or authorized AI-produced textures/sequences under the existing source policy | Runtime scaling and tint do not create missing painted detail or required silhouette changes. |
 | Continuous rolling, tearing or material transformation | A suitable existing sequence; an authored or generated flipbook; optionally a video-derived sequence when a usable clip or authorized video capability exists | A generated clip is not mandatory. Check available tools before choosing the path; this reference installs no video service. |
 | A body animation with contact accents, reactive sparks or ground residue | A texture/sequence combined with engine-driven layers | Keep only layers that add necessary information or material behavior. A complete clip may already satisfy a simple effect. |
 

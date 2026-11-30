@@ -1,25 +1,36 @@
 ---
 name: game-content-pipeline-engineer
-description: "Choose how required game artwork, audio or 3D models will be produced and prepared for the selected runtime. Use for initial sourcing and production, including acquired and generated artwork, then extraction, spritesheet/atlas packing and import preparation; playback stays with its runtime consumer."
+description: "Plan and deliver game assets. Use when the GDD needs character motion or sound cues, or when selecting existing assets, adapting art, handing off imported files, checking animation playback or mixing sound in play."
 ---
 
 # Game Content Pipeline Engineer
 
-Derive usable resources and their production path from the required appearance, sound or behavior and the selected runtime's consumers. Use the current brief, established design or supplied material as the basis. Source choice, production, processing, provenance and import compatibility belong here; playback and control remain with their runtime consumers. File metadata is not a scene graph or proof of correct play.
+## Character animation and audio
 
-## Choose deliverables before requests
-
-Derive the artwork to request from the visible differences established by the GDD and selected visuals, where available. Choose the representation that preserves the intended appearance through the change at play size. A value can select painted states in a sheet or drive a mask over shared artwork. For [sheets and atlases](../../references/spritesheet-production.md#relate-the-sheet-to-its-consumers), distinguish selectable states from changes that need a playback sequence. Reuse suitable artwork and request the poses, surfaces or intermediate shapes the chosen playback needs.
-
-Keep parts or regions separately controllable if either can change while the other holds, including when their cues start together but end at different times. They can share a file while retaining that control. Bake together only what stays together through motion, lighting, occlusion and layout. Preserve contact, depth and the area revealed behind moving parts. Group production requests by shared appearance, scale and what the source can deliver. Pack the results according to the consumer's sampling, size and loading needs.
+- [Character animation](references/character-animation.md) — In design, decide which pose or transition communicates the action. In production, select or adapt clips and check their contact, timing and return to play.
+- [Game audio](references/game-audio.md) — In design, decide what the player hears during and between actions. In production, bind sound to the actual event or state and listen to the cues and music together.
 
 ## Acquire and deliver usable files
 
-Preserve explicit user source choices, suitable supplied/adopted assets and rights. For each independently usable artwork component or set that must match as a unit, search the self-hosted resource library first, then suitable Web sources, then authorized AI generation for the required asset type. Judge candidates against the selected appearance, required states and runtime compatibility, and stop once a suitable source is found. [Resource selection](../../references/resource-selection.md) covers candidate matching and acquisition evidence; audio follows its existing production choice there. For selected AI image production, the system imagegen Skill executes generation/editing of the planned deliverables.
+While the design is open, inspect a representative sample against the proposed scene, controls and camera. Identify what the asset must let the player recognize or do. Start with suitable files supplied by the user or already in the project. Let usable assets shape the visual direction. For competing sets with different projection or frame geometry, see the [map asset handoff](../../references/choosing-an-existing-asset-family.md). Preserve explicit appearance, source and licensing requirements.
 
-Acquire and inspect the selected files, preserving required appearance and behavior. Reuse the acquisition tools’ saved file facts and known sources, and hand off only adopted runtime files. An unmet art requirement remains a dependency.
+During production, use the suitable set and fill its gameplay gaps. For missing visual art, stop at the first source that supplies a usable file or set:
 
-Use [production/integration](../../references/production-integration.md) for import/format/source tracking, or [assembly examples](../../references/runtime-assembly-examples.md) for detached contacts, occlusion or stretched skins. Runtime sequence clocks and endings use [sheet playback](../../references/motion-implementation.md#sheet-and-sequence-playback). Reconcile real design/resource conflicts with their owning definitions and keep resource-only work within its boundary.
+1. Search the built-in BGS Library. If the first search is empty, vary the terms or relax optional filters. Follow [resource selection](../../references/resource-selection.md) to inspect and import the selected originals and dependencies.
+2. Search permitted web publishers for the remaining gap. Verify the sample, license and runtime fit.
+3. For remaining drawn art, use authorized AI image generation through the resource author within the project budget. For models or rigs, use the [3D production method](../../references/3d-production.md).
+
+Use code-drawn core art only when the user chooses it. If a core role remains uncovered, identify that role and continue with the usable files. Engine layout, effects and animation of adopted artwork are ordinary implementation work.
+
+Hand off each chosen file’s actual returned project-relative path, gameplay role, source, license and required credits, including when Library use is optional. If a batch partly fails, retain every ready item and its path. Identify failed selections and any left unattempted separately. During implementation, bind the selected files to those roles and exercise them in play. Record the requirement, incompatibility or observed defect that justifies replacing a selection. For integrated public assets, follow the [source record format](../../references/resource-selection.md#adopted-public-sources).
+
+## Produce or adapt artwork when needed
+
+Use the selected visuals and gameplay states to decide what must be drawn, moved or replaced independently. Keep parts that change separately controllable, including the surfaces revealed behind them. For compatible parts, a shared atlas with named regions can preserve independent control. Use the [sheet method](../../references/spritesheet-production.md#relate-the-sheet-to-its-consumers) for frames, contact points and playback sequences.
+
+For authorized image production, use the configured image tool and ImageGen Skill. For missing drawn character poses use the [character reference image](../../references/ai-sprite-animation.md#ai-production-when-selected). For scene art, supply a representative view and identify the parts that move or become exposed. Verify the delivered files with the selected engine's loader.
+
+For import or provenance issues use [production and integration](../../references/production-integration.md). Use [assembly examples](../../references/runtime-assembly-examples.md) for detached contacts, occlusion or stretching, and [sheet playback](../../references/motion-implementation.md#sheet-and-sequence-playback) for timing or endings.
 
 ## Detail for the current resource
 

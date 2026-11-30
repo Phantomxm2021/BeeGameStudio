@@ -10,6 +10,6 @@ Turn the main uncertainty into a falsifiable behavior hypothesis with the releva
 
 Offer the smallest change addressing a supported cause, its tradeoff and the next observation. Separate recorded behavior from a plausible explanation; check competing explanations such as an input defect before redesigning a mechanic. An Agent's strategy is not representative-player evidence. Stop after the requested decision/test question; no full design rewrite or autonomous evaluation loop.
 
-For an authorized runtime check, the existing game-playtest-performance method owns execution and evidence. Route a concrete composition, UI, feel, control or pacing issue to its existing specialist, selecting only what the cause needs.
+If the brief calls for a change in mood or intensity, use the [pacing examples](emotional-arc-framework.md) to identify which player action or event could produce that change.
 
 Source notes: [Nintendo developer interview](https://www.nintendo.com/en-gb/Iwata-Asks/Iwata-Asks-New-Super-Mario-Bros-Wii/Volume-2/4-Adjusting-the-Map-in-a-Daily-Cycle/4-Adjusting-the-Map-in-a-Daily-Cycle-233027.html) supports iterative player-path reasoning; [open-game-skills gameplay validation](https://github.com/jammyfu/open-game-skills/blob/1bf9419d3aabd442e768bbdbc7bcae4cf53c6461/skills/disciplines/gameplay-validation/SKILL.md) distinguishes tested paths and drivers. This reference is original synthesis, not a transplanted workflow or proof of enjoyment.

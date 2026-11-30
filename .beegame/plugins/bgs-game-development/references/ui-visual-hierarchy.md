@@ -1,12 +1,12 @@
 # Screen Composition Studies
 
-Use to study how existing pictures establish appearance and information hierarchy, or to inform a composition choice or diagnose a visible loss of treatment. A narrow text, binding or input fix can use the established project design without external research. Read the applicable example and picture, not every style at task startup.
+Use to compare composition, visual identity and information hierarchy at an actual moment of play. Find applicable game pictures through [GRL](grl-research.md#find-evidence-for-the-same-player-moment). For a focused repair, the established project design is the comparison source.
 
 ## Read the relevant picture
 
-A style name leaves appearance choices open. Compare actual pictures by the player situation, viewing distance, subject proportions, contour, material, typography and distribution of emphasis. Identify the relationship useful to this game and what does not fit. Once the project has a selected design, use it for production and runtime comparison; these examples help explain a choice rather than replace that target.
+A style name leaves appearance choices open. Compare actual pictures by the player situation, viewing distance, subject proportions, contour, material, typography and distribution of emphasis. Identify the relationship useful to this game and what does not fit. Once the project has a selected design, use it for production and runtime comparison.
 
-The official image links below are visual references, not bundled runtime assets or permission to copy artwork, fonts or branding. For a first-hand observation, inspect the relevant image; its title or this prose is not image inspection. When integrating another researcher’s source-backed observations, retain their source, material path, viewing conditions and limits. Inspect a related picture to resolve an identified evidence gap, conflict or new design question; attribute retained observations without claiming to have personally made them. If evidence is unavailable, retain that uncertainty. The observations are BGS's interpretation, not measured player results or universal style definitions.
+For a first-hand observation, inspect the picture at its intended scale. Record the focal subject, how the scene and interface share space, and what the player can act on without changing view. Compare those relationships in a different treatment of the same task. A still supports observations about composition and appearance. Timing, feedback and readability while moving need a sequence.
 
 ## Finished-game references
 

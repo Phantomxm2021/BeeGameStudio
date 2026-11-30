@@ -4,6 +4,12 @@ Use this reference for an unresolved relationship between a player's action, its
 
 Choose a representation that makes the relationship clear: prose for a simple rule, a table for alternatives or resource flows, or a small diagram for spatial dependencies and state transitions. Label what a connection means; an example route is not a forced sequence, and a dependency is not a chronological step.
 
+## Find the rule that changes the passage
+
+Start with a concrete situation the brief calls for and follow what the player can act on, what resolves, and what becomes possible next. A useful unit can express one result the player experiences, such as whether a move is legal, whether an object changes ownership, or whether the next attempt begins in the same state. Break out a rule when changing it would affect a later action, a player-facing cue or the result of the passage. Keep fixed requirements explicit and leave delegated decisions open until they can be compared on their consequences.
+
+One introduction may teach a rule through placement or feedback. A lasting change can come from mastery, a changing board, new information or resource pressure. The repeated action should clarify which of these actually matters for this brief. Link an exit or recovery to the actual rule that produces it. Keep the shortest useful chain for the first build.
+
 ## Why repeat the action?
 
 When the open question concerns the value of repeating an action, a short walkthrough can connect the starting state and available information to a legal action, resulting state, feedback and next situation. Derive it from the owning definitions; it must not invent a convenient resource conversion, timing window or outcome. Use it to explain what the player can learn, choose or express on repetition, not as a second rule set. Do not require strategic choices in a reflex game or uncertainty in a deliberately predictable puzzle.

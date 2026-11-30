@@ -13,7 +13,7 @@ Describe the affected subject at its gameplay camera: how planes and edges read,
 | A surface communicates activation or transformation | A localized emission/mask/deformation driven by the confirmed state | A decorative pulse implies an event that never happened, or the transient cue loses the persistent result |
 | Space and effects retain a depth relationship | Appropriate light falloff, fog, transparency or selective screen-space treatment | Glow erases contact edges, a screen effect obscures HUD information, or foreground and background collapse together |
 
-These are alternatives for a demonstrated appearance need, not a required set of effects. The [finished-picture studies](ui-visual-hierarchy.md#finished-game-references) distinguish visible observations from proposed techniques; a screenshot cannot identify the shader that produced it.
+These are alternatives for a demonstrated appearance need, not a required set of effects. The [screen composition method](ui-visual-hierarchy.md#read-the-relevant-picture) distinguishes visible observations from proposed techniques; a screenshot cannot identify the shader that produced it.
 
 For concrete light-band, authored-paint and image-filter implementations, use [style-to-rendering cases](style-rendering-cases.md). Sprite-specific sampling/lighting uses [2D rendering](2d-rendering-cases.md).
 

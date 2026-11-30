@@ -1,4 +1,4 @@
 interface:
   display_name: "Playable Scene and Space Design"
-  short_description: "Shape playable layouts, scale, sightlines and encounter pacing."
-  default_prompt: "Use $bgs-game-development:game-scene-designer to resolve playable scene and spatial organization using the current rules and selected design."
+  short_description: "Assemble playable layouts, collision contact and render layers."
+  default_prompt: "Use $bgs-game-development:game-scene-designer to assemble this scene and verify player contact and visibility."

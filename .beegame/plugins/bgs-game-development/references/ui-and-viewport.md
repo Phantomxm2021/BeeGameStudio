@@ -1,6 +1,7 @@
 # UI and viewport
 
-Use for stretched art, HUD drift, responsive overlays or incorrect hit areas.
+Use for Phaser canvas sizing, overlay coordinates, panel rendering or hit-area
+APIs.
 
 ## Distinguish sizes and spaces
 
@@ -26,11 +27,9 @@ Place a non-scrolling HUD in its existing overlay layer or scene; a dedicated
 HUD scene is useful only when it needs an independent lifetime/camera. If using
 world objects as HUD, deliberately account for camera scroll and zoom.
 
-Keep the selected art's silhouette, border thickness and content padding. A
-stretchable panel may use nine-slice metadata if the installed API and source
-support it; whole-frame stretching distorts corners. Rigid ornaments/icons
-usually keep their aspect ratio. Text wrapping width and font availability can
-change the visual bounds even when the parent panel is correctly placed.
+When a panel's artwork contract supplies slice regions, check whether the installed
+Phaser API supports them. Text wrap width and font availability affect measured
+bounds independently of panel placement.
 
 When a control's intended hit target is its width/height rectangle, use native
 size-based input. For a Container without an existing input object,

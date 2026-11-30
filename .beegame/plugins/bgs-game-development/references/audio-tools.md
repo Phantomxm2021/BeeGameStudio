@@ -44,19 +44,16 @@ ffmpeg -nostdin -hide_banner -nostats -xerror -i "music.ogg" -map 0:a:0 -af "ebu
 
 The native filter reports integrated loudness and true peak; choose any acceptance target from the actual mix requirements, not a universal music level. Retain the inspected file and conditions in existing production evidence. These commands neither certify a loop nor audition the music. Engine-cooked clips/banks may need the engine's own inspection: observe the adopted import/compression, loop binding and affected player passage there. A decoded source file does not verify that build. Keep the PCM-only helper below for its supported measurements; no new decoder or inspection wrapper is needed.
 
-## Build a request, not an audio engine
+## Author a short cue
 
-[compose-audio.mjs](../scripts/compose-audio.mjs) exports `noteHz`, `beatMs`, `phrase`, `repeatPhrase`, `partials` and `audioRequest`. A project-owned generator imports needed helpers for simple procedural cues or an intentionally oscillator-based palette and emits the existing resources request. The MIDI example below demonstrates a sampled-instrument path. Keep musical decisions in ordinary code.
+Use the shell to run FFmpeg directly for simple procedural cues if the project needs them and the tool is available. This example writes a short tone with an attack and tail. Choose the sound, output format and path for the actual game.
 
-```js
-import { partials, audioRequest } from '<installed-plugin>/scripts/compose-audio.mjs';
-const voices = partials(700, [{ ratio: 1, durationMs: 150, gain: .045 },
-  { ratio: 2.35, durationMs: 65, gain: .012 }], { attackMs: 3 });
-console.log(JSON.stringify(audioRequest([{ id: 'place', duration_ms: 180, voices }],
-  { place: 'assets/runtime/place.wav' })));
+```sh
+ffmpeg -n -f lavfi -i "sine=frequency=660:sample_rate=44100:duration=0.16" \
+  -af "afade=t=in:d=0.005,afade=t=out:st=0.06:d=0.10" -c:a pcm_s16le cue.wav
 ```
 
-These notes/levels are illustrative, not a style preset. Beat fields use quarter-note beats; BPM is quarter notes/minute. Numeric notes are MIDI numbers, null is a rest, and `frequency_hz` is explicit Hz. Choose attack/release for the note length. `partials` produces sine voices with authored ratios, gains and linear decays, not a physical instrument/filter/reverb model. Use current production help for accepted fields and capacity: the helpers neither render nor define service limits.
+For more involved cues, use the project's existing synthesis tools or a licensed clip. Record the source or synthesis settings with the adopted asset. Listen at the intended in-game level.
 
 ## An original arrangement study
 

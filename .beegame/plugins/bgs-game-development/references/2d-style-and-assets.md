@@ -9,7 +9,7 @@ Use for authored characters, environments, tiles, effects or UI artwork. Select 
 | Pixel art | Pixel-cluster size, deliberate stepped contours, color ramps, texture density and relative sprite scale. | Work from the actual native image resolution and intended display scale; choose consistent sampling/grid behavior. A nearest-filtered high-resolution picture is not automatically authored pixel art. |
 | Clean cartoon / vector-like | Broad proportions, curve quality, chosen contour weight, flat or graded fills and restrained interior detail. | Preserve those shapes in acquired/produced images. SVG, PNG and atlas regions are possible representations; source-vector artwork does not imply a live vector renderer or a bone rig. |
 | Painted / watercolor | Which marks follow wood, stone, cloth or foliage; hard versus washed edges; local values and depth layers. | Retain the painted surfaces, suitable alpha and independently composed parts. Choose how drawn illumination and runtime light combine. A colored gradient behind generic shapes loses the authored material. |
-| Ink / sketch / print | Deliberate irregular contours, hatching or printed masses, paper/ink texture, and the hierarchy of marks. | Put the intended variation in the artwork; a sketch edge need not jitter randomly at runtime. See the existing [Pentiment typography and paper study](ui-visual-hierarchy.md#pentiment-typography-participates-in-the-art) for a different printed treatment, not a universal handwriting preset. |
+| Ink / sketch / print | Deliberate irregular contours, hatching or printed masses, paper/ink texture, and the hierarchy of marks. | Put the intended variation in the artwork; a sketch edge need not jitter randomly at runtime. Keep text roles distinct within a shared printed treatment. |
 | Illustrated volume | Coherent projection, visible planes, edge highlights, painted shadows and contact with the ground. | 2D images can depict substantial volume. Preserve their view and contact reference when assembling them; an isometric label does not prove a 3D source model or authorize changing the camera. |
 
 UI skins cross these appearances. Describe the actual silhouette, icon weight, corners/borders, text space and control states together with the world treatment. Their image format does not determine layout, behavior or transitions. Use [UI artwork at runtime size](production-integration.md#ui-artwork-at-runtime-size) for affected scaling and stretch regions.
@@ -40,7 +40,7 @@ Wood strokes, stone shapes and roof edges carry different surface character; sof
 
 ![Tiny Teddy cover: simplified rounded characters with strong contours and bounded color areas](https://assetstorev1-prd-cdn.unity3d.com/key-image/2b2eca96-10b0-49ce-8f94-fa95dd6c2e64.png?v=1)
 
-The heads, ears and costume shapes remain recognizable through bold outlines and simplified interiors. The publisher lists SVG/Inkscape sources and PNG textures with action animations. This does not establish skeletal data or that cover shadows are baked into each sprite. A different drawn contour/material relationship is visible in the existing [Cuphead study](ui-visual-hierarchy.md#cuphead-distinct-marks-for-actors-and-surroundings).
+The heads, ears and costume shapes remain recognizable through bold outlines and simplified interiors. The publisher lists SVG/Inkscape sources and PNG textures with action animations. This does not establish skeletal data or that cover shadows are baked into each sprite.
 
 ### Sketch scene: Scribble Platformer
 

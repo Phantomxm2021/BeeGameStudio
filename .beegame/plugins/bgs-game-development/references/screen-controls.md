@@ -4,6 +4,20 @@ Profiles: [First person](#first-person-grounded) · [Third person](#third-person
 
 Use these contracts for non-XR controls, adapting forward axes, handedness and units to the actual engine. Resolve the movement basis from confirmed design, control definitions and instructions, not camera mobility or a profile label. Infer it only where those sources determine the mapping. When several mappings remain valid, authorized first-time design may choose one in the existing control definition; diagnosis retains the unresolved expectation instead of substituting camera-relative movement. Existing behavior identifies the implementation, not its correctness. Profile examples below apply only to the corresponding chosen mapping.
 
+## Held input across focus changes
+
+A release can go to a different window or frame. In the game controller that owns input, reuse its reset operation for held directions, held buttons and pending one-shot actions. Leave simulation state such as velocity, cooldowns and progress alone. For a browser controller, attach these listeners alongside its normal input handlers:
+
+```js
+const onVisibilityChange = () => {
+  if (document.hidden) resetInput();
+};
+window.addEventListener("blur", resetInput);
+document.addEventListener("visibilitychange", onVisibilityChange);
+```
+
+On teardown, remove both listeners using the same callbacks. Regaining focus waits for fresh input. For a captured pointer, also release its actions on cancellation or lost capture. If the engine already resets these states on loss of input, use that lifecycle.
+
 ## First-Person Grounded
 
 For `first_person_grounded`, separate body yaw from camera pitch.

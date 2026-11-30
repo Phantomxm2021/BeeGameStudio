@@ -4,6 +4,8 @@ Use for actual 3D rigging, clip export/import or locomotion-transition work. Reu
 
 ## Rig and export compatibility
 
+Start with the target model and its compatible rig or clips. Identify a missing model or rig in the handoff. When authoring a new clip, block the contacts and weight shifts on the rig, key the pelvis and participating limbs as appropriate to the anatomy, and inspect the interpolated motion on the skinned mesh. Reimport the named clip with its binding and verify it on that model from the supported camera angles.
+
 Establish the model's units, forward/up axes, rest/bind transforms and bone mapping before changing a rig. For skin repairs, inspect joints in motion: automatic weights may affect the opposite side, rigid accessories or disconnected parts. Normalize/prune weights on a runtime copy according to the target's influence limit. When baking control-rig motion, preserve the editable source and export only the intended runtime bones, meshes and clips.
 
 A model and separately exported clips need compatible bind transforms, not just matching bone names. If import succeeds but the body distorts, compare the evaluated first pose and contact poses on the actual model in the same coordinate space. Check rest-pose changes and exporter settings before compensating with arbitrary bone offsets. Diagnose missing textures from the delivered dependency set without relying on files in the author's source directory.

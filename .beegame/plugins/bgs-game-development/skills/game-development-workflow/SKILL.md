@@ -1,21 +1,72 @@
 ---
 name: game-development-workflow
-description: "Coordinate a new game or cross-discipline game delivery from confirmed requirements and selected designs through resource production, implementation and verification. Use even when the engine is already chosen; focused API, asset, UI or bug repairs go directly to their specialist."
+description: "Turn a game brief into a playable MVP. Research open gameplay choices, design the player flow and the game's art, scene and UI together, then review the GDD, integrate assets and playtest."
 ---
 
 # Game Development Workflow
 
-Start at the first unresolved dependency in the current assignment, using its brief, selected visuals, configuration and saved work. Design-only, resource-only and repair assignments keep their own scope and stopping points. For a full build, the lead delegates the GDD to `bgs_gdd`, submits it for independent design review and returns findings to that author. After approval, `bgs_assets` produces the runtime files. `bgs_implementation` builds and playtests with those files. A wait timeout leaves the assignment with its author. Intervene when a specific failed or blocked operation prevents progress. The lead submits the delivered files and reuses that author’s observations for the same build and conditions. Ask the author about a required result only when its evidence is missing, contradictory or stale.
+## Choose the starting point
 
-## Resolve dependencies before expanding work
+Read the request and fixed settings. Explore open direction for a new game. For an approved GDD, resumed session or scoped change, continue from settled decisions.
 
-| Current work | Methods to use for its open questions | Basis for continuing |
-| --- | --- | --- |
-| Establish the player experience | [Systems](../game-systems-designer-expert/SKILL.md) for rules; [Art](../game-art-director-expert/SKILL.md) for selected appearance; [UI](../game-ui-ux-designer/SKILL.md) for information/actions; [Scene](../game-scene-designer/SKILL.md) for playable arrangements. | The action, consequence, required information and adopted visual relationships can coexist under the confirmed platform and inputs. Reuse resolved decisions; develop only the gaps within the assignment. |
-| Obtain and prepare appearance/sound inputs | [Pipeline](../game-content-pipeline-engineer/SKILL.md) for visual acquisition and preparation under its source order; [Audio](../game-audio-designer/SKILL.md) for the required audible expression. | Before sourcing the first batch, use the selected visuals and GDD to identify the motion, occlusion and HUD feedback these assets must support across the events that use them. Choose resources that preserve the required appearance at play size or the intended sound identity. If fit is unresolved, resolve the smallest consequential part within the applicable source before expanding across a resource family or the whole game. |
-| Implement a representative player situation | The selected engine's APIs/documentation, [UI](../game-ui-ux-designer/SKILL.md), [Feel](../game-feel-designer/SKILL.md) and the relevant Art/Audio methods. | Bring the adopted inputs into the actual scene, camera and controls. Connect one representative event from trigger to visible and audible feedback at play speed. Compare it with the selected design, then implement the remaining effects established by the GDD within the assignment. A diagnostic placeholder answers only its behavior question; it does not establish the final appearance. |
-| Complete and verify the authorized scope | [Playtest](../game-playtest-performance/SKILL.md), reusing applicable observations. | Actual outcomes and adopted presentation hold under the required inputs and display conditions. Retain observed defects and unverified conditions; fix the affected source or implementation and retest that scope. A local visual defect does not reopen the whole direction. |
+## 1. Explore what this game could be
 
-These are dependencies within the assignment, not four new stages or a requirement to load every linked Skill. Read the method for the decision being made, reusing sufficient guidance already in context. Use [Creative](../game-creative-director-expert/SKILL.md) only for an unresolved player promise or direction; a selected direction does not need another candidate-selection round.
+Use [Game systems](../game-systems-designer-expert/SKILL.md) to separate requirements from genre habits. Where direction is open, sketch different games that honor the brief. Describe the same moment in each: what the player does, notices and cares about, and how it looks or feels. If the descriptions still fit each other after changing the names, explore a different choice. Keep specified mechanics or visuals fixed and explore where the user left room.
 
-Honor explicit runtime choices and existing projects. For a new Web game, a React selection specifies the host. Default the game scene to [Phaser 4](../phaser4-gamedev/SKILL.md) for 2D or [Three.js](../threejs-gamedev/SKILL.md) for 3D. Unity, Godot, Unreal and other selected engines use their own native facilities. The working criteria come from this game's adopted design and target conditions, not a fixed palette, layout, numeric aesthetic score or browser-only abstraction.
+## 2. Shape the direction with the user and GRL
+
+Use [Grill Me](../grilling/SKILL.md) to ask about the difference most likely to change the game. When the user can answer from experience, ask now and wait. Bring references into the conversation when seeing the difference would help them answer. A genre and build settings alone leave direction open.
+
+After a reply changes the intended experience, revisit how the player should see the world: where they look from, what fills the frame and which visual qualities convey the mood. Keep explicit preferences. For delegated choices, use [GRL](../../references/grl-research.md) to compare treatments suited to this answer, including an alternative to earlier favorites when they still compete. Reuse earlier evidence where it answers the new question.
+
+When play, look and overall experience are clear or delegated, describe the chosen moment and the tradeoff that settled it. Carry open visual decisions into the scene and interface sketches.
+
+## 3. Design how the game plays
+
+Define the required features for the chosen activity. Connect the mechanisms into the player's flow from first contact through the relevant actions, consequences and changes in play to recovery or an ending. Place teaching, new decisions and changes in stakes where they serve the brief. Walk through the rules and select the passage that delivers the intended experience at MVP scope.
+
+## 4. Let art direction lead the scene and UI/UX together
+
+Use [Art direction](../game-art-director-expert/SKILL.md) to sketch competing whole frames at play size where the look is open. Keep the player moment fixed; vary viewpoint, spatial arrangement and visual treatment. Could the same frame serve the discarded experience with only new labels or colors? If so, identify the shared constraint or try a composition that better expresses the chosen experience.
+
+Develop [scene](../game-scene-designer/SKILL.md) and [UI/UX](../game-ui-ux-designer/SKILL.md) on that frame. Resolve space, sightlines, controls and feedback together. Revise the composition and art when the action is hard to read or operate. A thumbnail or rough diagram is enough to compare. Inspect user files, project assets and [Library samples](../../references/resource-selection.md) if their visual or motion properties could change the direction's fit.
+
+## 5. Assemble and review the GDD
+
+Once the player flow and joint visual design fit, assemble the complete MVP design in `docs/GDD.md`. Use the user's title or a short project title as the first level-one heading. Document the experience, scope, flow, rules, art, playable space and interface at buildable detail. Put the observed case, discarded alternative and reason beside major choices. Specify what remains to test in the first build.
+
+Give any delegated GDD author and the independent native [reviewer](../game-design-check/SKILL.md) the original brief, the user's actual interview answers and qualifications, fixed settings, chosen direction and its evidence. The reviewer reads the saved GDD in a fresh context. Resolve blocking findings before implementation. Nonessential art and tuning may remain open.
+
+## Build the first playable version
+
+Use the [content pipeline](../game-content-pipeline-engineer/SKILL.md) to select and integrate suitable files for the passage. Follow its source order for gaps. Use actual delivery paths to bind assets to the objects, actions and feedback they serve. Keep replaceable presentation separate from gameplay rules. If a core asset is unavailable, identify the affected action and continue with the parts that can be tried.
+
+Assemble the agreed scene, interface and rules in the selected engine. Use [Phaser 4](../phaser4-gamedev/SKILL.md) or [Three.js](../threejs-gamedev/SKILL.md) when that is the selected runtime. Finish the agreed passage with normal player controls before expanding it.
+
+## Let play determine the next change
+
+Play the core passage on each delivery target in scope using normal controls. Compare actions, cues and outcomes with the brief or GDD, including essential transitions and recovery. Honor explicit acceptance commitments. Use [browser playtest](../game-playtest-performance/SKILL.md) for web builds. Report editor and target-device evidence separately.
+
+Outside those checks, sample the changed case with the greatest potential impact on play. Expand only when an issue or separate risk could block the agreed experience.
+
+- The player understands the goal but the action fails or responds at the wrong time: inspect input, rules, timing or collision.
+- The action works but the player misses the opportunity or misreads the result: inspect the actual asset and state binding, framing, contrast, feedback or UI at play speed.
+- The controls and cues work but the player has no reason to make the intended decision: revisit the rule or encounter in the GDD. Confirm any change to the user's agreed intent.
+
+Fix the observed cause and replay the affected moment. Stop when those checks are done and no observed issue blocks the agreed experience. If a check is blocked, report the outcome as unverified and explain why. Deliver the build with observed results and remaining issues.
+
+## Skill responsibilities
+
+| Current task | Skill |
+| --- | --- |
+| Establish the user's intent for a game with open direction or an interview they request | [Grilling](../grilling/SKILL.md) |
+| Break down a brief, define player actions and consequences, or tune the rules | [Game systems](../game-systems-designer-expert/SKILL.md) |
+| Lead the visual direction for the playable world and interface | [Art direction](../game-art-director-expert/SKILL.md) |
+| Shape the playable space, camera and encounters, or check access and sightlines | [Scene design](../game-scene-designer/SKILL.md) |
+| Compose the view around the player's decisions, controls and feedback | [UI/UX](../game-ui-ux-designer/SKILL.md) |
+| Define how an action should respond, or tune input timing, movement and impact | [Controls and feel](../game-feel-designer/SKILL.md) |
+| Find, prepare and hand off art, animation or audio that conveys the intended action or state | [Content pipeline](../game-content-pipeline-engineer/SKILL.md) |
+| Define or implement a body-scale XR interaction involving reach, tracking or comfort | [Spatial gameplay](../spatial-computing-game-expert/SKILL.md) |
+| Independently review the saved GDD against the brief | [Design review](../game-design-check/SKILL.md) |
+| Implement or debug gameplay in the project's chosen engine | [Phaser 4](../phaser4-gamedev/SKILL.md) or [Three.js](../threejs-gamedev/SKILL.md), when applicable |
+| Play a browser build with the intended controls or reproduce a player-visible defect there | [Browser playtest](../game-playtest-performance/SKILL.md) |

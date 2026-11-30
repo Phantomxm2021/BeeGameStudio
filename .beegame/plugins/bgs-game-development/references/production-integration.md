@@ -46,6 +46,8 @@ Examples of concrete reference material: [Unciv's UI skins](https://github.com/y
 
 Reuse the project's existing localization/resource bindings for the supported languages. Keep ordinary labels, counters and instructions live; where lettering itself is authored artwork, retain that expression in language-specific variants rather than replace it with generic text or require every locale to share one bitmap. Check actual translated strings and dynamic character coverage when choosing or subsetting fonts. A declared font family or language tag does not prove that its glyphs, shaping or target-renderer support are available.
 
+Use the resource library for an appropriate licensed font when available. For an external font, use the project's package manager or download the file and its license from the official source with the shell. Keep the license with the project and record the source URL, version and runtime file in the existing asset delivery record. Subset only when needed, using an available local utility such as `pyftsubset`, and verify the required glyphs in the target runtime.
+
 Bind only resources whose language actually changes: text-bearing art, subtitles and speech where that language coverage is required. Music and nonverbal effects can remain shared. Multiple interface languages do not authorize new translated voice production. Keep variants and dependencies under the actual engine's existing resource identifiers and loading path; a language selection changes the selected resource, not gameplay identity or a second asset registry. Use the same preview/publication base for dynamically selected Web URLs, and retain the currently usable presentation if a required variant fails to load.
 
 ## UI artwork at runtime size
