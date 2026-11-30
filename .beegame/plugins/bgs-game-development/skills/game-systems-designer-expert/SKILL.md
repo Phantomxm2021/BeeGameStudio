@@ -13,7 +13,7 @@ Split those moments into player needs and the mechanisms that could serve them. 
 
 ## Define and check the rules
 
-Resolve the assigned rule, state transition or numerical question. Use [GRL](../../references/grl-research.md) to compare how actual games address consequential open choices. Select rules and features for the consequences they produce across the player flow. Preserve the user-confirmed behavior and the concrete observation that informs a choice. If timing, expression or enjoyment remains uncertain, state what would confirm it in play.
+Resolve the assigned rule, state transition or numerical question. Use [GRL](../../references/grl-research.md) to compare how actual games address consequential open choices. Select rules and features for the consequences they produce across the player flow. Preserve the user-confirmed behavior and the concrete observation that informs a choice. If timing, expression or enjoyment remains uncertain, name the open design choice and how it affects the player.
 
 Base the GDD on the user's latest choices in the conversation. Give each rule one definition. A sentence can show what triggers a change and what the player sees. When several conditions compete, a table can make the different outcomes clearer. Use that same definition when describing controls or tracing a playable passage.
 
