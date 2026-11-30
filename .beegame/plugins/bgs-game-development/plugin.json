@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "bgs-game-development",
-  "version": "1.0.97",
+  "version": "1.0.98",
   "description": "Turn a game brief into a playable MVP with reference-backed design, coordinated scene and interface work, asset integration and playtesting.",
   "extensions": {
     "com.openai": {
